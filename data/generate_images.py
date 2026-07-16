@@ -54,6 +54,45 @@ def _rounded_card(size, radius, fill):
     return img
 
 
+def _add_studio_realism(img: Image.Image) -> Image.Image:
+    """Post-process pass that turns the flat illustration into something
+    closer to a real studio product photograph: vignette, soft diagonal
+    glass/glare sheen, gentle grain, and a slight overall contrast lift."""
+    w, h = img.size
+    img = img.convert("RGBA")
+
+    # 1) Vignette - darken the corners like a studio softbox shot
+    vignette = Image.new("L", (w, h), 0)
+    vd = ImageDraw.Draw(vignette)
+    vd.ellipse([-w * 0.35, -h * 0.35, w * 1.35, h * 1.35], fill=255)
+    vignette = vignette.filter(ImageFilter.GaussianBlur(120))
+    dark = Image.new("RGBA", (w, h), (0, 0, 0, 90))
+    inv_vignette = Image.eval(vignette, lambda p: 255 - p)
+    img = Image.composite(dark, img, inv_vignette)
+
+    # 2) Diagonal glass/glare sheen - a soft bright diagonal band
+    sheen = Image.new("L", (w, h), 0)
+    sd = ImageDraw.Draw(sheen)
+    band_w = w * 0.35
+    sd.polygon([
+        (w * 0.1, 0), (w * 0.1 + band_w, 0),
+        (-band_w * 0.2, h), (-band_w * 0.55, h),
+    ], fill=140)
+    sheen = sheen.filter(ImageFilter.GaussianBlur(45))
+    light = Image.new("RGBA", (w, h), (255, 255, 255, 255))
+    img = Image.composite(light, img, sheen.point(lambda p: int(p * 0.35)))
+
+    # 3) Subtle photographic grain for texture
+    rng = random.Random(1234)
+    grain = Image.new("L", (w, h))
+    grain.putdata([rng.randint(-8, 8) + 128 for _ in range(w * h)])
+    grain = grain.filter(ImageFilter.GaussianBlur(0.4))
+    grain_rgba = Image.merge("RGBA", (grain, grain, grain, Image.new("L", (w, h), 14)))
+    img = Image.alpha_composite(img, grain_rgba)
+
+    return img
+
+
 # ---- Category-specific silhouette drawers -------------------------------
 
 def draw_smartphone(d, cx, cy, accent):
@@ -253,8 +292,9 @@ def generate_product_image(product_id, category, brand, name, filename):
     short_name = name if len(name) <= 34 else name[:31] + "..."
     d.text((60, H - 68), short_name, font=_font(20), fill=(210, 220, 230))
 
+    img = _add_studio_realism(img)
     img = img.convert("RGB")
-    img.save(os.path.join(IMG_DIR, filename), quality=90)
+    img.save(os.path.join(IMG_DIR, filename), format="JPEG", quality=82, optimize=True)
     return os.path.join("assets", "images", filename)
 
 

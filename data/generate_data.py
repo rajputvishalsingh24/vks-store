@@ -154,7 +154,7 @@ def build_catalog(n_per_model=2):
                 warranty = random.choice(["6 Months", "1 Year", "2 Years"])
                 seller = random.choice(["RetailTech Direct", "ElectroMart Hub", "PrimeGadget Sellers", "TechBazaar Store"])
 
-                filename = f"p{pid}.png"
+                filename = f"p{pid}.jpg"
                 generate_product_image(pid, category, brand, name, filename)
 
                 rows.append({
