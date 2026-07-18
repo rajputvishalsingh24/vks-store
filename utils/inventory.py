@@ -8,8 +8,13 @@ immediately/live across the whole app (product grid, product page,
 cart, dashboards) without a page reload.
 """
 
+import os
+import re
+import glob
 import streamlit as st
 import pandas as pd
+
+REAL_PHOTOS_DIR = os.path.join(os.path.dirname(__file__), "..", "assets", "real_photos")
 
 
 def _stock_status(qty: int) -> str:
@@ -32,12 +37,45 @@ def _dynamic_price(base_price: float, qty: int) -> float:
     return round(base_price * 0.94, -1)
 
 
+def _slugify(text: str) -> str:
+    text = text.lower()
+    text = re.sub(r"[^a-z0-9]+", "_", text).strip("_")
+    return text
+
+
+def _scan_real_photos() -> dict:
+    """Scans assets/real_photos/ for image files and builds a lookup dict
+    keyed by both product_id (e.g. '1001.jpg') and a slugified product
+    name (e.g. 'samsung_galaxy_s24.jpg'), so real photos can be matched
+    either by ID or by a human-readable filename."""
+    lookup = {}
+    if not os.path.isdir(REAL_PHOTOS_DIR):
+        return lookup
+    for filepath in glob.glob(os.path.join(REAL_PHOTOS_DIR, "*")):
+        if not os.path.isfile(filepath):
+            continue
+        ext = os.path.splitext(filepath)[1].lower()
+        if ext not in (".jpg", ".jpeg", ".png", ".webp"):
+            continue
+        stem = os.path.splitext(os.path.basename(filepath))[0]
+        lookup[stem.lower()] = os.path.relpath(filepath, os.path.join(os.path.dirname(__file__), ".."))
+    return lookup
+
+
 def init_inventory(df: pd.DataFrame):
-    """Load the product catalog into live session state exactly once."""
+    """Load the product catalog into live session state exactly once.
+    Any real photo found in assets/real_photos/ (named either by product
+    ID like '1001.jpg' or by product name like 'samsung_galaxy_s24.jpg')
+    automatically overrides the generated placeholder — no admin login
+    or manual upload step needed."""
     if "inventory" not in st.session_state:
         st.session_state.inventory = df.set_index("product_id").to_dict(orient="index")
+        real_photos = _scan_real_photos()
         for pid, row in st.session_state.inventory.items():
             row["generated_image"] = row["image"]  # keep original for revert
+            match = real_photos.get(str(pid)) or real_photos.get(_slugify(row["name"]))
+            if match:
+                row["image"] = match
     if "sold_today_live" not in st.session_state:
         st.session_state.sold_today_live = {
             pid: row["sold_today"] for pid, row in st.session_state.inventory.items()

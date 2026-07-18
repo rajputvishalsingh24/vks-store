@@ -93,6 +93,26 @@ project/
    the generated files.
 7. Open the local URL Streamlit prints (usually `http://localhost:8501`).
 
+## 📸 Adding Real Product Photos (no login needed)
+
+The easiest way: just drop image files into `assets/real_photos/`.
+
+1. Open `assets/real_photos/HOW_TO_NAME_YOUR_PHOTOS.csv` — it lists every
+   product with two acceptable filenames for its photo (by ID, or by name).
+2. Save your real photo into `assets/real_photos/` using **either** name, e.g.:
+   - `1001.jpg` (matches by product ID), **or**
+   - `samsung_galaxy_s24.jpg` (matches by product name)
+3. Restart the app (`streamlit run app.py`). That product now shows your
+   real photo everywhere in the store automatically — no admin login, no
+   extra clicks.
+
+You can also upload photos live (while the app is running, no restart)
+via the **Admin Dashboard → 🖼️ Products & Photos** tab if you prefer a
+point-and-click way instead of dropping files into a folder.
+
+⚠️ Only use photos you have the rights to use — real product photos from
+manufacturers/retailers are copyrighted.
+
 ## 🎛️ Customizing
 
 Everything is configurable without touching app logic:

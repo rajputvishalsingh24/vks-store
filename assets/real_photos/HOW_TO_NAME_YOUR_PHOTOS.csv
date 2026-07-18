@@ -1,0 +1,151 @@
+product_id,name,brand,category,photo_filename_option_1_by_id,photo_filename_option_2_by_name
+1001,Samsung Galaxy S24,Samsung,Smartphones,1001.jpg,samsung_galaxy_s24.jpg
+1002,Samsung Galaxy S24 (256GB),Samsung,Smartphones,1002.jpg,samsung_galaxy_s24_256gb.jpg
+1003,Apple iPhone 15,Apple,Smartphones,1003.jpg,apple_iphone_15.jpg
+1004,Apple iPhone 15 (256GB),Apple,Smartphones,1004.jpg,apple_iphone_15_256gb.jpg
+1005,OnePlus Nord 4,OnePlus,Smartphones,1005.jpg,oneplus_nord_4.jpg
+1006,OnePlus Nord 4 (256GB),OnePlus,Smartphones,1006.jpg,oneplus_nord_4_256gb.jpg
+1007,Xiaomi Redmi Note 13,Xiaomi,Smartphones,1007.jpg,xiaomi_redmi_note_13.jpg
+1008,Xiaomi Redmi Note 13 (256GB),Xiaomi,Smartphones,1008.jpg,xiaomi_redmi_note_13_256gb.jpg
+1009,Realme Narzo 70,Realme,Smartphones,1009.jpg,realme_narzo_70.jpg
+1010,Realme Narzo 70 (256GB),Realme,Smartphones,1010.jpg,realme_narzo_70_256gb.jpg
+1011,Vivo V30,Vivo,Smartphones,1011.jpg,vivo_v30.jpg
+1012,Vivo V30 (256GB),Vivo,Smartphones,1012.jpg,vivo_v30_256gb.jpg
+1013,Dell Inspiron 15,Dell,Laptops,1013.jpg,dell_inspiron_15.jpg
+1014,Dell Inspiron 15 (256GB),Dell,Laptops,1014.jpg,dell_inspiron_15_256gb.jpg
+1015,HP Pavilion 14,HP,Laptops,1015.jpg,hp_pavilion_14.jpg
+1016,HP Pavilion 14 (256GB),HP,Laptops,1016.jpg,hp_pavilion_14_256gb.jpg
+1017,Lenovo IdeaPad Slim 5,Lenovo,Laptops,1017.jpg,lenovo_ideapad_slim_5.jpg
+1018,Lenovo IdeaPad Slim 5 (256GB),Lenovo,Laptops,1018.jpg,lenovo_ideapad_slim_5_256gb.jpg
+1019,Asus Vivobook 16,Asus,Laptops,1019.jpg,asus_vivobook_16.jpg
+1020,Asus Vivobook 16 (256GB),Asus,Laptops,1020.jpg,asus_vivobook_16_256gb.jpg
+1021,Acer Aspire 7,Acer,Laptops,1021.jpg,acer_aspire_7.jpg
+1022,Acer Aspire 7 (256GB),Acer,Laptops,1022.jpg,acer_aspire_7_256gb.jpg
+1023,Apple MacBook Air,Apple,Laptops,1023.jpg,apple_macbook_air.jpg
+1024,Apple MacBook Air (256GB),Apple,Laptops,1024.jpg,apple_macbook_air_256gb.jpg
+1025,"Samsung Crystal 4K 43""",Samsung,Smart TVs,1025.jpg,samsung_crystal_4k_43.jpg
+1026,"Samsung Crystal 4K 43"" (256GB)",Samsung,Smart TVs,1026.jpg,samsung_crystal_4k_43_256gb.jpg
+1027,"LG UHD 55""",LG,Smart TVs,1027.jpg,lg_uhd_55.jpg
+1028,"LG UHD 55"" (256GB)",LG,Smart TVs,1028.jpg,lg_uhd_55_256gb.jpg
+1029,"Sony Bravia 50""",Sony,Smart TVs,1029.jpg,sony_bravia_50.jpg
+1030,"Sony Bravia 50"" (256GB)",Sony,Smart TVs,1030.jpg,sony_bravia_50_256gb.jpg
+1031,"Mi X Pro 43""",Mi,Smart TVs,1031.jpg,mi_x_pro_43.jpg
+1032,"Mi X Pro 43"" (256GB)",Mi,Smart TVs,1032.jpg,mi_x_pro_43_256gb.jpg
+1033,"TCL C-Series 55""",TCL,Smart TVs,1033.jpg,tcl_c_series_55.jpg
+1034,"TCL C-Series 55"" (256GB)",TCL,Smart TVs,1034.jpg,tcl_c_series_55_256gb.jpg
+1035,"OnePlus Y1S 43""",OnePlus,Smart TVs,1035.jpg,oneplus_y1s_43.jpg
+1036,"OnePlus Y1S 43"" (256GB)",OnePlus,Smart TVs,1036.jpg,oneplus_y1s_43_256gb.jpg
+1037,Apple iPad 10th Gen,Apple,Tablets,1037.jpg,apple_ipad_10th_gen.jpg
+1038,Apple iPad 10th Gen (256GB),Apple,Tablets,1038.jpg,apple_ipad_10th_gen_256gb.jpg
+1039,Samsung Galaxy Tab S9,Samsung,Tablets,1039.jpg,samsung_galaxy_tab_s9.jpg
+1040,Samsung Galaxy Tab S9 (256GB),Samsung,Tablets,1040.jpg,samsung_galaxy_tab_s9_256gb.jpg
+1041,Lenovo Tab M10,Lenovo,Tablets,1041.jpg,lenovo_tab_m10.jpg
+1042,Lenovo Tab M10 (256GB),Lenovo,Tablets,1042.jpg,lenovo_tab_m10_256gb.jpg
+1043,Xiaomi Pad 6,Xiaomi,Tablets,1043.jpg,xiaomi_pad_6.jpg
+1044,Xiaomi Pad 6 (256GB),Xiaomi,Tablets,1044.jpg,xiaomi_pad_6_256gb.jpg
+1045,Realme Pad 2,Realme,Tablets,1045.jpg,realme_pad_2.jpg
+1046,Realme Pad 2 (256GB),Realme,Tablets,1046.jpg,realme_pad_2_256gb.jpg
+1047,Apple Watch SE,Apple,Smart Watches,1047.jpg,apple_watch_se.jpg
+1048,Apple Watch SE (256GB),Apple,Smart Watches,1048.jpg,apple_watch_se_256gb.jpg
+1049,Samsung Galaxy Watch 6,Samsung,Smart Watches,1049.jpg,samsung_galaxy_watch_6.jpg
+1050,Samsung Galaxy Watch 6 (256GB),Samsung,Smart Watches,1050.jpg,samsung_galaxy_watch_6_256gb.jpg
+1051,Noise ColorFit Pro 4,Noise,Smart Watches,1051.jpg,noise_colorfit_pro_4.jpg
+1052,Noise ColorFit Pro 4 (256GB),Noise,Smart Watches,1052.jpg,noise_colorfit_pro_4_256gb.jpg
+1053,boAt Wave Pro,boAt,Smart Watches,1053.jpg,boat_wave_pro.jpg
+1054,boAt Wave Pro (256GB),boAt,Smart Watches,1054.jpg,boat_wave_pro_256gb.jpg
+1055,Fire-Boltt Phoenix,Fire-Boltt,Smart Watches,1055.jpg,fire_boltt_phoenix.jpg
+1056,Fire-Boltt Phoenix (256GB),Fire-Boltt,Smart Watches,1056.jpg,fire_boltt_phoenix_256gb.jpg
+1057,Sony PlayStation 5,Sony,Gaming Consoles,1057.jpg,sony_playstation_5.jpg
+1058,Sony PlayStation 5 (256GB),Sony,Gaming Consoles,1058.jpg,sony_playstation_5_256gb.jpg
+1059,Microsoft Xbox Series X,Microsoft,Gaming Consoles,1059.jpg,microsoft_xbox_series_x.jpg
+1060,Microsoft Xbox Series X (256GB),Microsoft,Gaming Consoles,1060.jpg,microsoft_xbox_series_x_256gb.jpg
+1061,Nintendo Switch OLED,Nintendo,Gaming Consoles,1061.jpg,nintendo_switch_oled.jpg
+1062,Nintendo Switch OLED (256GB),Nintendo,Gaming Consoles,1062.jpg,nintendo_switch_oled_256gb.jpg
+1063,boAt Rockerz 550,boAt,Headphones,1063.jpg,boat_rockerz_550.jpg
+1064,boAt Rockerz 550 (256GB),boAt,Headphones,1064.jpg,boat_rockerz_550_256gb.jpg
+1065,JBL Tune 720BT,JBL,Headphones,1065.jpg,jbl_tune_720bt.jpg
+1066,JBL Tune 720BT (256GB),JBL,Headphones,1066.jpg,jbl_tune_720bt_256gb.jpg
+1067,Sony WH-CH520,Sony,Headphones,1067.jpg,sony_wh_ch520.jpg
+1068,Sony WH-CH520 (256GB),Sony,Headphones,1068.jpg,sony_wh_ch520_256gb.jpg
+1069,Sennheiser HD 250BT,Sennheiser,Headphones,1069.jpg,sennheiser_hd_250bt.jpg
+1070,Sennheiser HD 250BT (256GB),Sennheiser,Headphones,1070.jpg,sennheiser_hd_250bt_256gb.jpg
+1071,Noise Buds VS104,Noise,Headphones,1071.jpg,noise_buds_vs104.jpg
+1072,Noise Buds VS104 (256GB),Noise,Headphones,1072.jpg,noise_buds_vs104_256gb.jpg
+1073,JBL Flip 6,JBL,Speakers,1073.jpg,jbl_flip_6.jpg
+1074,JBL Flip 6 (256GB),JBL,Speakers,1074.jpg,jbl_flip_6_256gb.jpg
+1075,boAt Stone 1200,boAt,Speakers,1075.jpg,boat_stone_1200.jpg
+1076,boAt Stone 1200 (256GB),boAt,Speakers,1076.jpg,boat_stone_1200_256gb.jpg
+1077,Sony SRS-XB13,Sony,Speakers,1077.jpg,sony_srs_xb13.jpg
+1078,Sony SRS-XB13 (256GB),Sony,Speakers,1078.jpg,sony_srs_xb13_256gb.jpg
+1079,Marshall Emberton II,Marshall,Speakers,1079.jpg,marshall_emberton_ii.jpg
+1080,Marshall Emberton II (256GB),Marshall,Speakers,1080.jpg,marshall_emberton_ii_256gb.jpg
+1081,Canon EOS 1500D,Canon,Cameras,1081.jpg,canon_eos_1500d.jpg
+1082,Canon EOS 1500D (256GB),Canon,Cameras,1082.jpg,canon_eos_1500d_256gb.jpg
+1083,Nikon D3500,Nikon,Cameras,1083.jpg,nikon_d3500.jpg
+1084,Nikon D3500 (256GB),Nikon,Cameras,1084.jpg,nikon_d3500_256gb.jpg
+1085,Sony Alpha ZV-E10,Sony,Cameras,1085.jpg,sony_alpha_zv_e10.jpg
+1086,Sony Alpha ZV-E10 (256GB),Sony,Cameras,1086.jpg,sony_alpha_zv_e10_256gb.jpg
+1087,GoPro Hero 12 Black,GoPro,Cameras,1087.jpg,gopro_hero_12_black.jpg
+1088,GoPro Hero 12 Black (256GB),GoPro,Cameras,1088.jpg,gopro_hero_12_black_256gb.jpg
+1089,HP DeskJet 2331,HP,Printers,1089.jpg,hp_deskjet_2331.jpg
+1090,HP DeskJet 2331 (256GB),HP,Printers,1090.jpg,hp_deskjet_2331_256gb.jpg
+1091,Canon Pixma E477,Canon,Printers,1091.jpg,canon_pixma_e477.jpg
+1092,Canon Pixma E477 (256GB),Canon,Printers,1092.jpg,canon_pixma_e477_256gb.jpg
+1093,Epson EcoTank L3250,Epson,Printers,1093.jpg,epson_ecotank_l3250.jpg
+1094,Epson EcoTank L3250 (256GB),Epson,Printers,1094.jpg,epson_ecotank_l3250_256gb.jpg
+1095,"Samsung 24"" FHD",Samsung,Monitors,1095.jpg,samsung_24_fhd.jpg
+1096,"Samsung 24"" FHD (256GB)",Samsung,Monitors,1096.jpg,samsung_24_fhd_256gb.jpg
+1097,"LG 27"" QHD",LG,Monitors,1097.jpg,lg_27_qhd.jpg
+1098,"LG 27"" QHD (256GB)",LG,Monitors,1098.jpg,lg_27_qhd_256gb.jpg
+1099,Dell S2421H,Dell,Monitors,1099.jpg,dell_s2421h.jpg
+1100,Dell S2421H (256GB),Dell,Monitors,1100.jpg,dell_s2421h_256gb.jpg
+1101,"Acer Nitro 27""",Acer,Monitors,1101.jpg,acer_nitro_27.jpg
+1102,"Acer Nitro 27"" (256GB)",Acer,Monitors,1102.jpg,acer_nitro_27_256gb.jpg
+1103,Logitech K120,Logitech,Keyboards,1103.jpg,logitech_k120.jpg
+1104,Logitech K120 (256GB),Logitech,Keyboards,1104.jpg,logitech_k120_256gb.jpg
+1105,boAt Airtype 1,boAt,Keyboards,1105.jpg,boat_airtype_1.jpg
+1106,boAt Airtype 1 (256GB),boAt,Keyboards,1106.jpg,boat_airtype_1_256gb.jpg
+1107,HP K200,HP,Keyboards,1107.jpg,hp_k200.jpg
+1108,HP K200 (256GB),HP,Keyboards,1108.jpg,hp_k200_256gb.jpg
+1109,Dell KB216,Dell,Keyboards,1109.jpg,dell_kb216.jpg
+1110,Dell KB216 (256GB),Dell,Keyboards,1110.jpg,dell_kb216_256gb.jpg
+1111,Logitech M235,Logitech,Mouse,1111.jpg,logitech_m235.jpg
+1112,Logitech M235 (256GB),Logitech,Mouse,1112.jpg,logitech_m235_256gb.jpg
+1113,HP M100,HP,Mouse,1113.jpg,hp_m100.jpg
+1114,HP M100 (256GB),HP,Mouse,1114.jpg,hp_m100_256gb.jpg
+1115,Dell MS116,Dell,Mouse,1115.jpg,dell_ms116.jpg
+1116,Dell MS116 (256GB),Dell,Mouse,1116.jpg,dell_ms116_256gb.jpg
+1117,Zebronics Zeb-Comet,Zebronics,Mouse,1117.jpg,zebronics_zeb_comet.jpg
+1118,Zebronics Zeb-Comet (256GB),Zebronics,Mouse,1118.jpg,zebronics_zeb_comet_256gb.jpg
+1119,TP-Link Archer C6,TP-Link,Routers,1119.jpg,tp_link_archer_c6.jpg
+1120,TP-Link Archer C6 (256GB),TP-Link,Routers,1120.jpg,tp_link_archer_c6_256gb.jpg
+1121,D-Link DIR-841,D-Link,Routers,1121.jpg,d_link_dir_841.jpg
+1122,D-Link DIR-841 (256GB),D-Link,Routers,1122.jpg,d_link_dir_841_256gb.jpg
+1123,Netgear R6120,Netgear,Routers,1123.jpg,netgear_r6120.jpg
+1124,Netgear R6120 (256GB),Netgear,Routers,1124.jpg,netgear_r6120_256gb.jpg
+1125,Mercusys MR70X,Mercusys,Routers,1125.jpg,mercusys_mr70x.jpg
+1126,Mercusys MR70X (256GB),Mercusys,Routers,1126.jpg,mercusys_mr70x_256gb.jpg
+1127,Samsung 970 EVO 1TB,Samsung,SSD & Storage,1127.jpg,samsung_970_evo_1tb.jpg
+1128,Samsung 970 EVO 1TB (256GB),Samsung,SSD & Storage,1128.jpg,samsung_970_evo_1tb_256gb.jpg
+1129,WD Blue 500GB SSD,WD,SSD & Storage,1129.jpg,wd_blue_500gb_ssd.jpg
+1130,WD Blue 500GB SSD (256GB),WD,SSD & Storage,1130.jpg,wd_blue_500gb_ssd_256gb.jpg
+1131,Seagate Barracuda 1TB HDD,Seagate,SSD & Storage,1131.jpg,seagate_barracuda_1tb_hdd.jpg
+1132,Seagate Barracuda 1TB HDD (256GB),Seagate,SSD & Storage,1132.jpg,seagate_barracuda_1tb_hdd_256gb.jpg
+1133,Crucial MX500 500GB,Crucial,SSD & Storage,1133.jpg,crucial_mx500_500gb.jpg
+1134,Crucial MX500 500GB (256GB),Crucial,SSD & Storage,1134.jpg,crucial_mx500_500gb_256gb.jpg
+1135,Mi Power Bank 20000mAh,Mi,Power Banks,1135.jpg,mi_power_bank_20000mah.jpg
+1136,Mi Power Bank 20000mAh (256GB),Mi,Power Banks,1136.jpg,mi_power_bank_20000mah_256gb.jpg
+1137,boAt EnergyPro 10000,boAt,Power Banks,1137.jpg,boat_energypro_10000.jpg
+1138,boAt EnergyPro 10000 (256GB),boAt,Power Banks,1138.jpg,boat_energypro_10000_256gb.jpg
+1139,Ambrane 10000 PD,Ambrane,Power Banks,1139.jpg,ambrane_10000_pd.jpg
+1140,Ambrane 10000 PD (256GB),Ambrane,Power Banks,1140.jpg,ambrane_10000_pd_256gb.jpg
+1141,Realme 70W PowerBank,Realme,Power Banks,1141.jpg,realme_70w_powerbank.jpg
+1142,Realme 70W PowerBank (256GB),Realme,Power Banks,1142.jpg,realme_70w_powerbank_256gb.jpg
+1143,Amazon Echo Dot 5th Gen,Amazon,Smart Home,1143.jpg,amazon_echo_dot_5th_gen.jpg
+1144,Amazon Echo Dot 5th Gen (256GB),Amazon,Smart Home,1144.jpg,amazon_echo_dot_5th_gen_256gb.jpg
+1145,Google Nest Mini,Google,Smart Home,1145.jpg,google_nest_mini.jpg
+1146,Google Nest Mini (256GB),Google,Smart Home,1146.jpg,google_nest_mini_256gb.jpg
+1147,Mi Smart Bulb,Mi,Smart Home,1147.jpg,mi_smart_bulb.jpg
+1148,Mi Smart Bulb (256GB),Mi,Smart Home,1148.jpg,mi_smart_bulb_256gb.jpg
+1149,TP-Link Smart Plug,TP-Link,Smart Home,1149.jpg,tp_link_smart_plug.jpg
+1150,TP-Link Smart Plug (256GB),TP-Link,Smart Home,1150.jpg,tp_link_smart_plug_256gb.jpg
