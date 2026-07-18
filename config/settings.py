@@ -16,6 +16,12 @@ CUSTOMER_CARE_HOURS = "Mon-Sun, 8:00 AM - 11:00 PM IST"
 CUSTOMER_CARE_EMAIL = "support@electrohub.example"
 
 # ---------------------------------------------------------------------
+# Admin panel login (demo credentials — change before any real deployment)
+# ---------------------------------------------------------------------
+ADMIN_USERNAME = "admin"
+ADMIN_PASSWORD = "admin123"
+
+# ---------------------------------------------------------------------
 # Theme
 # ---------------------------------------------------------------------
 THEME = {

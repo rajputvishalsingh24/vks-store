@@ -34,6 +34,7 @@ from utils.payment import simulate_payment, PAYMENT_METHODS, BANKS, WALLETS
 from utils.celebrations import celebrate_single_purchase, celebrate_bulk_purchase
 from components.product_card import render_product_card
 from components.festive_popup import maybe_show_festive_popup
+from components.admin_panel import render_admin_login, render_admin_dashboard
 
 BASE_DIR = os.path.dirname(__file__)
 DATA_CSV = os.path.join(BASE_DIR, "data", "products.csv")
@@ -76,6 +77,10 @@ if "selected_product" not in st.session_state:
     st.session_state.selected_product = None
 if "last_celebration" not in st.session_state:
     st.session_state.last_celebration = None
+if "app_mode" not in st.session_state:
+    st.session_state.app_mode = "store"
+if "admin_authed" not in st.session_state:
+    st.session_state.admin_authed = False
 
 df = pd.read_csv(DATA_CSV)
 init_inventory(df)
@@ -89,33 +94,52 @@ with st.sidebar:
     st.markdown("## 🛒 ElectroHub")
     st.caption("Your Trusted Electronics Store")
 
-    if st.button("🏠 Home", use_container_width=True):
-        st.session_state.page = "home"; st.rerun()
-    if st.button("🧾 Cart", use_container_width=True):
-        st.session_state.page = "cart"; st.rerun()
-    if st.button("📦 My Orders", use_container_width=True):
-        st.session_state.page = "orders"; st.rerun()
-    if st.button("📊 Live Inventory Dashboard", use_container_width=True):
-        st.session_state.page = "inventory"; st.rerun()
-
+    st.markdown("#### App Section")
+    m1, m2 = st.columns(2)
+    with m1:
+        if st.button("🛍️ Storefront", use_container_width=True,
+                      type="primary" if st.session_state.app_mode == "store" else "secondary"):
+            st.session_state.app_mode = "store"; st.rerun()
+    with m2:
+        if st.button("🔐 Admin", use_container_width=True,
+                      type="primary" if st.session_state.app_mode == "admin" else "secondary"):
+            st.session_state.app_mode = "admin"; st.rerun()
     st.markdown("---")
-    st.markdown("#### Shop by Category")
-    for cat in CATEGORIES:
-        if st.button(cat, key=f"nav_{cat}", use_container_width=True):
-            st.session_state.page = "category"
-            st.session_state.selected_category = cat
-            st.rerun()
 
-    st.markdown("---")
-    cart_qty = sum(st.session_state.cart.values())
-    st.markdown(f"🛍️ **Cart:** {cart_qty} item(s)")
+    if st.session_state.app_mode == "store":
+        if st.button("🏠 Home", use_container_width=True):
+            st.session_state.page = "home"; st.rerun()
+        if st.button("🧾 Cart", use_container_width=True):
+            st.session_state.page = "cart"; st.rerun()
+        if st.button("📦 My Orders", use_container_width=True):
+            st.session_state.page = "orders"; st.rerun()
+        if st.button("📊 Live Inventory Dashboard", use_container_width=True):
+            st.session_state.page = "inventory"; st.rerun()
 
-    st.markdown("---")
-    st.markdown("#### 🎁 Festive Offers")
-    if st.button("Preview Festive Popup", use_container_width=True):
-        maybe_show_festive_popup(force=True)
-    if st.session_state.active_coupon:
-        st.success(f"Coupon **{st.session_state.active_coupon}** applied!")
+        st.markdown("---")
+        st.markdown("#### Shop by Category")
+        for cat in CATEGORIES:
+            if st.button(cat, key=f"nav_{cat}", use_container_width=True):
+                st.session_state.page = "category"
+                st.session_state.selected_category = cat
+                st.rerun()
+
+        st.markdown("---")
+        cart_qty = sum(st.session_state.cart.values())
+        st.markdown(f"🛍️ **Cart:** {cart_qty} item(s)")
+
+        st.markdown("---")
+        st.markdown("#### 🎁 Festive Offers")
+        if st.button("Preview Festive Popup", use_container_width=True):
+            maybe_show_festive_popup(force=True)
+        if st.session_state.active_coupon:
+            st.success(f"Coupon **{st.session_state.active_coupon}** applied!")
+    else:
+        st.markdown("#### 🔐 Admin Session")
+        if st.session_state.admin_authed:
+            st.success("Logged in as admin")
+        else:
+            st.warning("Not logged in")
 
     st.markdown("---")
     st.markdown("#### 📞 Customer Care")
@@ -128,8 +152,9 @@ with st.sidebar:
         unsafe_allow_html=True,
     )
 
-# Auto festive popup (once per session)
-maybe_show_festive_popup()
+# Auto festive popup (once per session, storefront only)
+if st.session_state.app_mode == "store":
+    maybe_show_festive_popup()
 
 
 # =======================================================================
@@ -509,7 +534,13 @@ PAGES = {
     "inventory": page_inventory,
 }
 
-PAGES.get(st.session_state.page, page_home)()
+if st.session_state.app_mode == "admin":
+    if not st.session_state.admin_authed:
+        render_admin_login()
+    else:
+        render_admin_dashboard()
+else:
+    PAGES.get(st.session_state.page, page_home)()
 
 st.markdown("---")
 st.caption(
