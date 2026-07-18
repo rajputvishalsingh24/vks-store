@@ -25,9 +25,9 @@ CSV_PATH = os.path.join(DATA_DIR, "products.csv")
 
 CATALOG = {
     "Smartphones": {
-        "brands": ["Samsung", "Apple", "OnePlus", "Xiaomi", "Realme", "Vivo"],
-        "models": ["Galaxy S24", "iPhone 15", "Nord 4", "Redmi Note 13", "Narzo 70", "V30"],
-        "price_range": (12999, 139999),
+        "brands": ["Samsung", "Apple", "OnePlus", "Xiaomi", "Realme", "Vivo", "Samsung"],
+        "models": ["Galaxy S24", "iPhone 15", "Nord 4", "Redmi Note 13", "Narzo 70", "V30", "Galaxy S25 Ultra"],
+        "price_range": (12999, 149999),
     },
     "Laptops": {
         "brands": ["Dell", "HP", "Lenovo", "Asus", "Acer", "Apple"],
